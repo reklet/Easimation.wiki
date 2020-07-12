@@ -11,27 +11,27 @@
 IMPORTANT NOTE: For those of you who don't know, when using AnimationTrack weight and you want animations to
 "stop playing", make sure you NEVER set it to 0 if you're planning to adjust the weight to something higher again.
 Set it to a really small number like .000001, because once you set an AnimationTrack's weight to 0, the server
-won't account for the animation anymore, and the animation won't replicate. It's a weird ROBLOX thing, it's not 
+won't account for the animation anymore, **and the animation won't replicate.** It's a weird ROBLOX thing, it's not 
 anyone's fault.
 
 
-Anyways hello, and thanks for getting my Easimation module! Here's some documentation and how to use it:
+Anyways hello, and thanks for getting my **Easimation** module! Here's some **documentation and how to use it:**
 
 
-DOCUMENTATION:
+# **DOCUMENTATION:**
 
--- ========== EVENTS ============
+## **EVENTS**
 
-• easimation.Played/easimation.Stopped - fired when the tween starts/stops when using easimation:Play() and easimation:Stop() (before the tween is actually visible)
-• easimation.PlayCompleted/easimation.StopCompleted - fired when the tween finishes when using easimation:Play() and easimation:Stop()
-• easimation.WeightEaseStarted - fired when the easing starts when using easimation:EaseWeight()
-• easimation.WeightEaseCompleted - fired when the easing tween completes when using easimation:EaseWeight()
-• easimation.SpeedEaseStarted- fired when the easing starts when using easimation:EaseSpeed()
-• easimation.SpeedEaseCompleted - fired when the easing tween completes when using easimation:EaseSpeed()
-• easimation.Eased - fired during easing constantly when the value is being updated (kind of like a Changed event)
+• _**easimation.Played/easimation.Stopped**_ - fired when the tween starts/stops when using easimation:Play() and easimation:Stop() (before the tween is actually visible)
+• _**easimation.PlayCompleted/easimation.StopCompleted**_ - fired when the tween finishes when using easimation:Play() and easimation:Stop()
+• _**easimation.WeightEaseStarted**_ - fired when the easing starts when using easimation:EaseWeight()
+• _**easimation.WeightEaseCompleted**_ - fired when the easing tween completes when using easimation:EaseWeight()
+• _**easimation.SpeedEaseStarted**_ - fired when the easing starts when using easimation:EaseSpeed()
+• _**easimation.SpeedEaseCompleted**_ - fired when the easing tween completes when using easimation:EaseSpeed()
+• _**easimation.Eased**_ - fired during easing constantly when the value is being updated (kind of like a Changed event)
 
 
--- ========== FUNCTIONS ============
+## **FUNCTIONS**
 
 
 ## **easimation.New(animation, humanoid)**
@@ -51,7 +51,7 @@ DOCUMENTATION:
       tween effect, this module tweens the weight to 1 and then sets the weight to your specified weight right after.
 
 
-**## easimationObject:Stop(tweenInfo)**
+## **easimationObject:Stop(tweenInfo)**
 
 	• After getting your easimation object by using easimation.New(), then you can also use easimationObject:Stop()
       where tweenInfo is the Tween info to ease with. It tweens from its current weight to 0.
