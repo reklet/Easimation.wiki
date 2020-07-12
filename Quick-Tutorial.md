@@ -1,4 +1,4 @@
-# **INSTRUCTION MANUAL  **
+# **INSTRUCTION MANUAL**
 
 To set it up, require it in the script(s) you need it for, obviously.
 Now, you need to make a new easimation object by using easimation.New() [documentation above]
