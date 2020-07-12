@@ -43,7 +43,7 @@ DOCUMENTATION:
       ex. easimation["animTrack"].IsPlaying --> would still be true or false
 
 
-**## easimationObject:Play(finalWeight, speed, tweenInfo)**
+### **easimationObject:Play(finalWeight, speed, tweenInfo)**
 
 	• After getting your easimation object by using easimation.New(), then you can use easimationObject:Play() where finalWeight is the 
   	  weight to ease to. :Play() eases from "0" to finalWeight, with tweenInfo specified by you. speed is the Speed to play
