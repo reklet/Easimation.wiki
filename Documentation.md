@@ -34,7 +34,7 @@ DOCUMENTATION:
 -- ========== FUNCTIONS ============
 
 
---  easimation.New(animation, humanoid)
+## **easimation.New(animation, humanoid)**
 
 	• Returns an easimation object with access to the easing functions, the easing events (listed above), and the original animation track. 
 	  You still have access to the original AnimationTrack's functions and properties, and you can access them by indexing the easimation
@@ -43,7 +43,7 @@ DOCUMENTATION:
       ex. easimation["animTrack"].IsPlaying --> would still be true or false
 
 
---  easimationObject:Play(finalWeight, speed, tweenInfo)
+**## easimationObject:Play(finalWeight, speed, tweenInfo)**
 
 	• After getting your easimation object by using easimation.New(), then you can use easimationObject:Play() where finalWeight is the 
   	  weight to ease to. :Play() eases from "0" to finalWeight, with tweenInfo specified by you. speed is the Speed to play
@@ -51,31 +51,31 @@ DOCUMENTATION:
       tween effect, this module tweens the weight to 1 and then sets the weight to your specified weight right after.
 
 
---  easimationObject:Stop(tweenInfo)
+**## easimationObject:Stop(tweenInfo)**
 
 	• After getting your easimation object by using easimation.New(), then you can also use easimationObject:Stop()
       where tweenInfo is the Tween info to ease with. It tweens from its current weight to 0.
 
 
-VIDEO THAT DEMONSTRATES ROBLOX'S NORMAL :Play() and :Stop(), which has no customization with easing and is forced linear:
+**VIDEO THAT DEMONSTRATES ROBLOX'S NORMAL :Play() and :Stop(), which has no customization with easing and is forced linear:**
 https://streamable.com/egkj6e
 
-VIDEO DEMONSTRATING EASIMATION'S :Play() and :Stop() with customizable easing:
+**VIDEO DEMONSTRATING EASIMATION'S :Play() and :Stop() with customizable easing:**
 https://streamable.com/7ud163
 
 
---  easimationObject:EaseWeight(finalWeight, tweenInfo)
+## **easimationObject:EaseWeight(finalWeight, tweenInfo)**
 
 	• After getting your easimation object by using easimation.New(), then you can also use easimationObject:EaseWeight(),
       where tweenInfo is the Tween info to ease with and finalWeight is the weight to tween to from its current weight.
 
-VIDEO DEMONSTRATING EASIMATION'S :EaseWeight():
+**VIDEO DEMONSTRATING EASIMATION'S :EaseWeight():**
 https://streamable.com/9c79h9
 
---  easimationObject:EaseSpeed(finalSpeed, tweenInfo)
+## **easimationObject:EaseSpeed(finalSpeed, tweenInfo)**
 
 	• After getting your easimation object by using easimation.New(), then you can also use easimationObject:EaseSpeed(),
       where tweenInfo is the Tween info to ease with and finalSpeed is the speed to tween to from its current speed.
 
-VIDEO DEMONSTRATING EASIMATION'S :EaseSpeed():
+**VIDEO DEMONSTRATING EASIMATION'S :EaseSpeed():**
 https://streamable.com/e74yl3
