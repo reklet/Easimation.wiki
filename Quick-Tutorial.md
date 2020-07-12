@@ -1,15 +1,14 @@
--- ===============  INSTRUCTION MANUAL  ================== 
+# **INSTRUCTION MANUAL  **
 
 To set it up, require it in the script(s) you need it for, obviously.
 Now, you need to make a new easimation object by using easimation.New() [documentation above]
 
-ex. local anim = easimation.New(script:WaitForChild("Animation"), humanoid)
+`ex. local anim = easimation.New(script:WaitForChild("Animation"), humanoid)`
 
 Now you have an easimation object with access to the functions and events, as well as the original AnimationTrack. You're only gaining,
 and not losing here.
 
-
-Demonstrations of each function:
+## **Demonstrations of each function:**
 
 	local anim = easimation.New(script:WaitForChild("Animation"), humanoid)
 	
