@@ -23,11 +23,17 @@ Anyways hello, and thanks for getting my **Easimation** module! Here's some **do
 ## **EVENTS**
 
 • _**easimation.Played/easimation.Stopped**_ - fired when the tween starts/stops when using easimation:Play() and easimation:Stop() (before the tween is actually visible)
+
 • _**easimation.PlayCompleted/easimation.StopCompleted**_ - fired when the tween finishes when using easimation:Play() and easimation:Stop()
+
 • _**easimation.WeightEaseStarted**_ - fired when the easing starts when using easimation:EaseWeight()
+
 • _**easimation.WeightEaseCompleted**_ - fired when the easing tween completes when using easimation:EaseWeight()
+
 • _**easimation.SpeedEaseStarted**_ - fired when the easing starts when using easimation:EaseSpeed()
+
 • _**easimation.SpeedEaseCompleted**_ - fired when the easing tween completes when using easimation:EaseSpeed()
+
 • _**easimation.Eased**_ - fired during easing constantly when the value is being updated (kind of like a Changed event)
 
 
