@@ -4,11 +4,11 @@
 █████╗░░███████║╚█████╗░██║██╔████╔██║███████║░░░██║░░░██║██║░░██║██╔██╗██║
 ██╔══╝░░██╔══██║░╚═══██╗██║██║╚██╔╝██║██╔══██║░░░██║░░░██║██║░░██║██║╚████║
 ███████╗██║░░██║██████╔╝██║██║░╚═╝░██║██║░░██║░░░██║░░░██║╚█████╔╝██║░╚███║
-╚══════╝╚═╝░░╚═╝╚═════╝░╚═╝╚═╝░░░░░╚═╝╚═╝░░╚═╝░░░╚═╝░░░╚═╝░╚════╝░╚═╝░░╚══╝  V1.0
+╚══════╝╚═╝░░╚═╝╚═════╝░╚═╝╚═╝░░░░░╚═╝╚═╝░░╚═╝░░░╚═╝░░░╚═╝░╚════╝░╚═╝░░╚══╝  # **V1.0**
 ＭＯＤＵＬＥ ＢＹ ＲＥＫ＿ＫＩＥ ７／１１／２０
 
 
-IMPORTANT NOTE: For those of you who don't know, when using AnimationTrack weight and you want animations to
+**IMPORTANT NOTE:** For those of you who don't know, when using AnimationTrack weight and you want animations to
 "stop playing", make sure you NEVER set it to 0 if you're planning to adjust the weight to something higher again.
 Set it to a really small number like .000001, because once you set an AnimationTrack's weight to 0, the server
 won't account for the animation anymore, **and the animation won't replicate.** It's a weird ROBLOX thing, it's not 
